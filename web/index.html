@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Simple Weather (Web Preview)</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="container">
+      <h1>Simple Weather</h1>
+      <div class="row">
+        <input id="city" type="text" placeholder="Enter city" />
+        <button id="search">Search</button>
+      </div>
+      <div id="card" class="card hidden">
+        <div class="line"><span class="label">Condition:</span> <span id="condition">-</span></div>
+        <div class="line"><span class="label">Temperature:</span> <span id="temp">-</span></div>
+        <div class="line"><span class="label">Humidity:</span> <span id="humidity">-</span></div>
+        <div class="line"><span class="label">Wind:</span> <span id="wind">-</span></div>
+      </div>
+      <div id="error" class="error hidden"></div>
+      <div id="progress" class="progress hidden">Loading…</div>
+      <p class="hint">Create <code>web/config.js</code> with <code>window.OWM_API_KEY = 'YOUR_KEY';</code></p>
+    </main>
+    <script src="config.js"></script>
+    <script src="main.js"></script>
+  </body>
+  </html>
+
+
